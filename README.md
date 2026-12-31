@@ -16,3 +16,4 @@ Just a newbie vibe coder. Building cool stuff with AI. ✨
 | [atukunare/Ywiky](https://github.com/atukunare/Ywiky) | [BakaryGibba/oss-issue-radar](https://github.com/BakaryGibba/oss-issue-radar) |
 | [GreyGhost27-art/headgrade](https://github.com/GreyGhost27-art/headgrade) | [Reeju2019/provenbugs](https://github.com/Reeju2019/provenbugs) |
 | [Under-Research-Labs/SNAGLINE](https://github.com/Under-Research-Labs/SNAGLINE) | [VefkHQ/vefkit](https://github.com/VefkHQ/vefkit) |
+| [chrlesbe/gitignore-audit](https://github.com/chrlesbe/gitignore-audit) | [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) |
